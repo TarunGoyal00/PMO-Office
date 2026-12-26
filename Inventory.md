@@ -5,3 +5,4 @@
 | Project Documentation | Available |
 | Resource Allocation | Pending |
 | Project Schedule | Pending |
+| Project Plan | Created |

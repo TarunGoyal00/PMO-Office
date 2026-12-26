@@ -1,0 +1,19 @@
+PMO PROJECT PLAN
+================
+
+Project Name: DevOps Lab 1 - PMO Collaboration
+
+Project Objectives:
+1. Maintain centralized project documentation.
+2. Track project resources and inventory.
+3. Monitor project schedules and deliverables.
+4. Synchronize updates using Git and GitHub.
+
+Project Activities:
+1. Project initiation
+2. Resource allocation
+3. Project planning
+4. Progress monitoring
+5. Project completion
+
+Project Status: In Progress
